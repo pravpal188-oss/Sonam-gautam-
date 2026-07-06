@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Special Message for Sonam</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#ffd6e7,#e8f5ff);
+    text-align:center;
+    color:#333;
+}
+.container{
+    max-width:700px;
+    margin:60px auto;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+h1{
+    color:#e91e63;
+}
+button{
+    background:#e91e63;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:25px;
+    font-size:16px;
+    cursor:pointer;
+}
+button:hover{
+    transform:scale(1.05);
+}
+#message{
+    display:none;
+    margin-top:20px;
+    font-size:18px;
+    line-height:1.8;
+}
+.footer{
+    margin-top:30px;
+    color:#777;
+}
+</style>
+
+<script>
+function showMessage(){
+    document.getElementById("message").style.display="block";
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌸 Dear Sonam Gautam 🌸</h1>
+
+<p>
+This page is dedicated to someone whose friendship has always been special to me.
+</p>
+
+<button onclick="showMessage()">💖 Read My Message</button>
+
+<div id="message">
+
+<p>
+Dear Sonam,
+</p>
+
+<p>
+I know things haven't been the same, and I truly feel sorry if my words or actions hurt you. That was never my intention.
+</p>
+
+<p>
+Your friendship has always meant a lot to me. I don't want to force anything or make you feel uncomfortable—I just wanted you to know how much I value the bond we shared.
+</p>
+
+<p>
+If I've made mistakes, I sincerely apologize. I hope that one day you can forgive me. Even if things don't return to how they were, I will always respect you and cherish the good memories we made together.
+</p>
+
+<p>
+Thank you for being an important part of my life.
+</p>
+
+<h2>🌼 With Respect & Best Wishes 🌼</h2>
+
+<h3>— Praveen Kumar</h3>
+
+</div>
+
+<div class="footer">
+"True friendship is built on understanding, respect, and kindness."
+</div>
+
+</div>
+
+</body>
+</html>
